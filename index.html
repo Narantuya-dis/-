@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberShop | Стиль и Борода</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">✂ BARBERSHOP</div>
+        <button id="mobileMenuBtn" class="burger" aria-label="Меню"><span></span></button>
+        <div class="nav-links">
+            <a href="#services">Услуги</a>
+            <a href="#masters">Мастера</a>
+            <a href="#contacts">Контакты</a>
+            <button id="openModalBtn" class="btn btn-outline">Записаться</button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Твой стиль. Твоя борода. Твои правила.</h1>
+            <p>Стрижки, бороды и королевское бритьё — всё для настоящих мужчин. Запишись онлайн за 1 минуту.</p>
+            <button id="openModalBtnHero" class="btn btn-primary btn-large">Записаться на стрижку</button>
+        </div>
+    </header>
+
+    <section id="services" class="section">
+        <h2 class="section-title">Наши услуги</h2>
+        <div class="services-grid">
+            <div class="card">
+                <div class="card-icon">✂</div>
+                <h3>Мужская стрижка</h3>
+                <p>Классика, фейд или креатив — подберём идеальный образ.</p>
+                <span class="price">1500 ₽</span>
+            </div>
+            <div class="card">
+                <div class="card-icon">🪒</div>
+                <h3>Стрижка бороды</h3>
+                <p>Оформление, моделирование и уход за вашей бородой.</p>
+                <span class="price">1000 ₽</span>
+            </div>
+            <div class="card">
+                <div class="card-icon">👑</div>
+                <h3>Королевское бритьё</h3>
+                <p>Горячее полотенце, опасная бритва и максимальный релакс.</p>
+                <span class="price">1800 ₽</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="masters" class="section section-dark">
+        <h2 class="section-title">Наши мастера</h2>
+        <div class="masters-grid">
+            <div class="master-card">
+                <h3>Александр</h3>
+                <p>Топ-барбер</p>
+            </div>
+            <div class="master-card">
+                <h3>Дмитрий</h3>
+                <p>Специалист по бородам</p>
+            </div>
+            <div class="master-card">
+                <h3>Елена</h3>
+                <p>Стилист-колорист</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="section contacts-section">
+        <h2 class="section-title">Контакты</h2>
+        <div class="contacts-grid">
+            <div class="contact-info">
+                <h3>BARBERSHOP</h3>
+                <p>Улан‑Удэ, ул. Свердлова, 19</p>
+                <p>+7 (950) 385-97-24</p>
+                <p>Ежедневно с 11:00 до 23:00</p>
+                <a href="https://t.me/jkmhsbd" target="_blank" rel="noopener noreferrer" class="btn btn-primary telegram-btn">
+                    ✈ Написать в Telegram
+                </a>
+            </div>
+            <div class="map-wrapper">
+                <!-- Карта Google Maps (embed) -->
+                <iframe
+                    src="https://www.google.com/maps?q=Улан-Удэ,+ул.+Свердлова,+19&output=embed"
+                    width="100%"
+                    height="350"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h3>BARBERSHOP</h3>
+                <p>Улан‑Удэ, ул. Свердлова, 19</p>
+                <p>+7 (950) 385-97-24</p>
+            </div>
+            <div>
+                <p>Ежедневно с 11:00 до 23:00</p>
+                <p>&copy; 2025 BarberShop. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно записи -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h2>Записаться</h2>
+            <form id="bookingForm">
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required pattern="[\+]?[78]?[\s\-\(]?\d{3}[\)\s\-]?\s?\d{3}[\s\-]?\d{2}[\s\-]?\d{2}" title="Введите корректный номер телефона">
+                <select name="service">
+                    <option value="Мужская стрижка">Мужская стрижка</option>
+                    <option value="Стрижка бороды">Стрижка бороды</option>
+                    <option value="Королевское бритьё">Королевское бритьё</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
